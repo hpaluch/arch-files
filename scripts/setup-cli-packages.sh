@@ -3,7 +3,8 @@
 set -xeuo pipefail
 sudo pacman -S --needed \
   curl btop fastfetch git git-lfs less lsof mc ncdu sysstat tmux vim wget \
-  man-db man-pages man-pages-utils
+  man-db man-pages man-pages-utils \
+  bind net-tools
 
 # basic configuration files
 f=$HOME/.tmux.conf
