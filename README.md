@@ -6,3 +6,5 @@ List of subprojects:
 
 * [archzfs/](archzfs/) - files to create ISO with ZFS support
 
+* [scripts/](scripts/) - setup and other shell scripts
+
