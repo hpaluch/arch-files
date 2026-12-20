@@ -11,13 +11,12 @@ This folder contains modified ISO template from
 
 How to build ZFS ISO:
 
-- first prepare your system:
+> WARNING: `setup.sh` script below will import and accept foreign PGP key
+> from ArchZFS project on: https://github.com/archzfs/archzfs/releases/tag/experimental
+
+- first prepare your system with:
   ```shell
-  sudo pacman -S --needed archiso
-  # import keys for external ZFS repository
-  sudo pacman-key --recv-keys 3A9917BF0DED5C13F69AC68FABEC0A1208037BE9
-  pacman-key --finger 3A9917BF0DED5C13F69AC68FABEC0A1208037BE9
-  sudo pacman-key --lsign-key 3A9917BF0DED5C13F69AC68FABEC0A1208037BE9
+  ./setup.sh
   ```
 - and then run:  
   ```shell
