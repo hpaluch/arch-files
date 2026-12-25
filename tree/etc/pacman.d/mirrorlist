@@ -1,0 +1,4 @@
+## Worldwide
+#Server = https://fastly.mirror.pkgbuild.com/$repo/os/$arch
+# use mirror: Faculty of Informatics, Masaryk University, Brno, Czech Republic
+Server = https://ftp.fi.muni.cz/pub/linux/arch/$repo/os/$arch
