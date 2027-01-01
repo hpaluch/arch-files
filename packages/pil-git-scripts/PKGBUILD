@@ -1,0 +1,21 @@
+# pil-git-scripts package for Arch Linux
+# based on my ../clockres/PKGBUILD "template"
+# Maintainer: Henryk Paluch <hpaluch (at) seznam (dotttt) cz>
+
+pkgname=(pil-git-scripts)
+pkgdesc='My Git scripts used at work'
+pkgver=0.99.2
+pkgrel=1
+arch=(any)
+license=('MIT')
+url='https://github.com/hpaluch-pil/pil-git-scripts'
+makedepends=('git')
+_commit=5f264ed4c5abd9ebfea59ed2f00cba3f0b58555e
+source=("pil-git-scripts-${_commit}::https://github.com/hpaluch-pil/pil-git-scripts/archive/${_commit}.tar.gz")
+sha256sums=('c15d257eafa4980588c5ab5eebdd7177a0a0667a82d5a90cbf209720cc1e9e9e')
+
+package() {
+  cd "$pkgname-$_commit/scripts"
+  install -t "$pkgdir/usr/bin" -D *.sh
+}
+
